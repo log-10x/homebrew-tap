@@ -20,16 +20,16 @@
 # See https://github.com/log-10x/pipeline-releases/blob/main/FLAVORS.md
 
 cask "log10x-cloud" do
-  version "1.1.139"
+  version "1.1.185"
 
   on_arm do
-    sha256 "ebd4a33a67b92d4305a6ef7d662758ca3017a9c281346b570f5cdd3eb4c3652f"
+    sha256 "3efbc797a847d322cf6f232bf468ea8cf8cff75d919055f0a2df61adaf77080d"
     url "https://github.com/log-10x/pipeline-releases/releases/download/#{version}/tenx-cloud-#{version}.dmg",
         verified: "github.com/log-10x/pipeline-releases/"
   end
 
   on_intel do
-    sha256 "e6612316a95a697473220ebf525280744d16f877d3361d23416edb8b0ad1c1dd"
+    sha256 "49add950ab2f209a7bda4980e8cf09683f60ea85461dd3dad671235a02e83842"
     url "https://github.com/log-10x/pipeline-releases/releases/download/#{version}/tenx-cloud-#{version}-intel.dmg",
         verified: "github.com/log-10x/pipeline-releases/"
   end

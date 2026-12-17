@@ -15,19 +15,19 @@
 class Log10x < Formula
   desc "Observability runtime for log/trace data optimization"
   homepage "https://log10x.com/"
-  version "1.1.139"
+  version "1.1.185"
   license :cannot_represent
 
   on_arm do
-    url "https://github.com/log-10x/pipeline-releases/releases/download/1.1.139/tenx-edge-1.1.139-macos-arm64-native",
+    url "https://github.com/log-10x/pipeline-releases/releases/download/1.1.185/tenx-edge-1.1.185-macos-arm64-native",
         verified: "github.com/log-10x/pipeline-releases/"
-    sha256 "50f04cc021c2c2ea037140b346bbe9abc6fa0d92959a6dc18aabb9e53abb8855"
+    sha256 "da86e2ed75d90b8561b4f0bccea984a20c5d8868e26d52a958517b69ec20b310"
   end
 
   on_intel do
-    url "https://github.com/log-10x/pipeline-releases/releases/download/1.1.139/tenx-edge-1.1.139-macos-amd64-native",
+    url "https://github.com/log-10x/pipeline-releases/releases/download/1.1.185/tenx-edge-1.1.185-macos-amd64-native",
         verified: "github.com/log-10x/pipeline-releases/"
-    sha256 "dc5695d1ade9c9efeb4520ca6d136c69de5c5b7d66d7d2f316deef8129aaae7c"
+    sha256 "100dc20f8cf9fe9f7679ec428e03a5243628f66e4d54af335b67e78a9f1d8889"
   end
 
   livecheck do
