@@ -9,8 +9,6 @@
 # flag values: every published release carries tenx-edge-<v>-macos-<arch>-native,
 # and log-10x/engine's release job finds them with exactly those patterns before
 # writing this file from its template.
-#
-# See https://github.com/log-10x/pipeline-releases/blob/main/FLAVORS.md
 
 class Log10x < Formula
   desc "Observability runtime for log/trace data optimization"
@@ -80,7 +78,7 @@ class Log10x < Formula
       Configuration defaults to #{etc}/tenx/.
       To override, set TENX_CONFIG and/or TENX_SYMBOLS_PATH in your environment.
 
-      Log10x requires a commercial license for production use.
+      The Log10x engine is free on up to 10 nodes with no licence token, and priced per node above that.
       Visit https://log10x.com/pricing for licensing options.
     EOS
   end

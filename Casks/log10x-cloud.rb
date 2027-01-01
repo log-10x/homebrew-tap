@@ -16,8 +16,6 @@
 #   3. Renaming a cask token orphans existing installs unless the rename is
 #      staged through `old_name`, which is a separate change with its own
 #      upgrade path.
-#
-# See https://github.com/log-10x/pipeline-releases/blob/main/FLAVORS.md
 
 cask "log10x-cloud" do
   version "1.1.185"
@@ -96,7 +94,7 @@ cask "log10x-cloud" do
     Configuration defaults to #{HOMEBREW_PREFIX}/etc/tenx/.
     To override, set TENX_CONFIG and/or TENX_SYMBOLS_PATH in your environment.
 
-    Log10x requires a commercial license for production use.
+    The Log10x engine is free on up to 10 nodes with no licence token, and priced per node above that.
     Visit https://log10x.com/pricing for licensing options.
   EOS
 end

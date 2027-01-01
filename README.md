@@ -7,6 +7,8 @@ Install [Log10x](https://www.log10x.com/?utm_source=github&utm_medium=readme&utm
 ## Install
 
 ```sh
+brew trust log-10x/tap
+
 # runtime: native CLI binary
 brew install log-10x/tap/log10x
 
